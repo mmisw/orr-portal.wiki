@@ -3,10 +3,10 @@
 > - Not all of these ORR instances may be in place already, and some may be down from time to time without prior notice.
 > - URLs are in general preliminary
 
-| URL |   |
-| ---------------------------- |-------------| 
-| http://cor.esipfed.org/ont/  | ESIP Community Ontology Repository |
-| https://mmisw.org/ont3/      | MMI Ontology Registry and Repository |
-| https://xdomes.org/ont/      |  |
-| https://sensorml.com/ont3/   |  |
+| Portal UI | API doc | Project |
+|---|---|---|
+| http://cor.esipfed.org/ont/  | http://cor.esipfed.org/ontapi/   | ESIP COR |
+| https://xdomes.org/ont/      | https://xdomes.org/ontapi/       | X-DOMES ORR |
+| `https://mmisw.org/ont/`     | `https://mmisw.org/ontapi/`      | MMI ORR |
+| `http://sensorml.com/ont/`   | `http://sensorml.com/ontapi/`    | SensorML ORR |
 
