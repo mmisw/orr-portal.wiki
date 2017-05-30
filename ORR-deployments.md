@@ -1,4 +1,3 @@
-> **NOTE**: Not all of these ORR instances may be in place already, and some may be down from time to time without prior notice.
 
 | Portal UI | API doc | Project |
 |---|---|---|
