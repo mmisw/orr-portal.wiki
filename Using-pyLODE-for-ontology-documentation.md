@@ -7,7 +7,7 @@
 
 Edit the crontab as follows `crontab -e` and then add the following line
 ```
-@reboot cd /path/to/pyLODE/ && ```gunicorn -b 0.0.0.0:8080 --chdir /path/to/pyLODE/pylode server:api &``` >> pyLODE.cronjob.out
+@reboot cd /path/to/pyLODE/ && gunicorn -b 0.0.0.0:8080 --chdir /path/to/pyLODE/pylode server:api & >> pyLODE.cronjob.out
 ```
 This ensures that pyLODE is started whenever the machine is rebooted and also simply redirects std output to the `pyLODE.cronjob.out`
 
