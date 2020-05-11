@@ -29,7 +29,25 @@ You can then gracefully restart HTTPD `sudo service httpd graceful`
 cd /path/to/pyLODE && gunicorn -b 0.0.0.0:8080 --chdir /path/to/pyLODE/pylode server:api &
 ```
 
-This will start the pyLODE service in the background on port 8080.
+This will start the pyLODE service in the background on port 8080 which can be accessed at `http://${myhost}/pylode`.
 
-# Result
-If all has gone well, you will now have a pyLODE service running on `http://${myhost}/pylode` which you can interact with.
+# orr-portal configuration
+
+grab a copy of the `local.config.js` file on the ORR host
+```
+docker cp orr:/path/to/tomcat/webapps/ont/js/local.config.js .
+```
+edit the file as follows
+```
+appConfig.externalTools.ontViewers = [{name: 'pyLODE', title: 'ESIP-hosted pyLODE server', srcUrlTemplate: 'http://cor.esipfed.org/pylode?url=$uri', moreInfoUrl: 'https://github.com/RDFLib/pyLODE'}]
+```
+...and then copy it back
+```
+docker cp local.config.js orr:/usr/local/tomcat/webapps/ont/js/
+```
+N.B. you may have to restart the ORR service.
+
+# Usage in orr-portal
+When you navigate to a specific resource and scroll to the `Data` section
+
+
