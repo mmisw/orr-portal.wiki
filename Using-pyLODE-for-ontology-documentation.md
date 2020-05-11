@@ -50,4 +50,4 @@ N.B. you may have to restart the ORR service.
 # Usage in orr-portal
 When you navigate to a specific resource and scroll to the `Data` section
 
-![pyLODE](https://drive.google.com/open?id=18I2scpdh-0lH3CEsNS4Ki9o2XCWCA9O1)
+![pyLODE](https://drive.google.com/file/d/18I2scpdh-0lH3CEsNS4Ki9o2XCWCA9O1/view)
