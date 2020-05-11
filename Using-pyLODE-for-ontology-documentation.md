@@ -48,6 +48,4 @@ docker cp local.config.js orr:/usr/local/tomcat/webapps/ont/js/
 N.B. you may have to restart the ORR service.
 
 # Usage in orr-portal
-When you navigate to a specific resource and scroll to the `Data` section
-
-![](https://www.dropbox.com/s/64e13o3wgizjbtn/Screen%20Shot%202020-05-11%20at%2012.23.07%20PM.png?dl=0)
+When you navigate to a specific resource and scroll to the `Data` section and you will now be able to vizualize and browse the resource via pyLODE.
