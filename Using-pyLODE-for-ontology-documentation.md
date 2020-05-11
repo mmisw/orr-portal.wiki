@@ -50,4 +50,4 @@ N.B. you may have to restart the ORR service.
 # Usage in orr-portal
 When you navigate to a specific resource and scroll to the `Data` section
 
-![](https://drive.google.com/file/d/18I2scpdh-0lH3CEsNS4Ki9o2XCWCA9O1/view?usp=sharing)
+![](https://www.dropbox.com/s/64e13o3wgizjbtn/Screen%20Shot%202020-05-11%20at%2012.23.07%20PM.png?dl=0)
