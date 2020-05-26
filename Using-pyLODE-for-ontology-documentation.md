@@ -26,7 +26,7 @@ You can then gracefully restart HTTPD `sudo service httpd graceful`
 # Start the pyLODE service
 
 ```
-cd /path/to/pyLODE && gunicorn -b 0.0.0.0:8080 --chdir /path/to/pyLODE/pylode server:api &
+cd /path/to/pyLODE && gunicorn -D -b 0.0.0.0:8080 --chdir /path/to/pyLODE/pylode server:api &
 ```
 
 This will start the pyLODE service in the background on port 8080 which can be accessed at `http://${myhost}/pylode`.
